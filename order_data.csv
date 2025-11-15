@@ -1,0 +1,9 @@
+OrderID,CustomerName,OrderDate,Product,Quantity,UnitPrice,TotalAmount,Status
+1001,John Doe,2025-01-02,Widget A,5,10.0,50.0,Shipped
+1002,Jane Smith,2025-01-04,Gadget B,2,25.0,50.0,Pending
+1003,Bill Barton,2025-01-05,Widget C,1,15.0,15.0,Delivered
+1004,Susan Lee,2025-01-08,Gadget A,3,20.0,60.0,Cancelled
+1005,Mike Brown,2025-01-10,Widget B,4,12.0,48.0,Pending
+1006,Alice Jones,2025-01-12,Gadget C,6,30.0,180.0,Shipped
+1007,Tom Green,2025-01-13,Widget A,2,10.0,20.0,Delivered
+1008,Lucy Black,2025-01-15,Gadget B,1,25.0,25.0,Pending
